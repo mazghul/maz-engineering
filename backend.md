@@ -24,6 +24,12 @@ For APIs, databases, background jobs and payments. The repository's own architec
 - Retry only what is safe to repeat. Use an idempotency key for the rest.
 - Webhooks: check the signature, expect duplicates and any order, and answer quickly.
 
+## Failures between successful steps
+
+- A timeout does not mean failure: the provider may have completed the action. Persist an operation identity before calling; reuse it on retry, check the provider's result, and reconcile unknown outcomes. Verify by dropping the response after success: one charge or external effect, with a recoverable local status.
+- A database commit and a queue publish are separate writes. When both must happen, use the project's transactional outbox or equivalent durable handoff. Verify a crash after commit and before publish: the job eventually runs without repeating its business effect.
+- A worker can continue after its lease expires. Check ownership at the write boundary (for example with a fencing token or conditional update); a lock alone is insufficient. Verify an expired worker resumes after its replacement: stale work cannot overwrite the result.
+
 ## Money
 
 - Store amounts as whole numbers in the smallest unit, with the currency.

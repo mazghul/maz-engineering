@@ -1,7 +1,7 @@
 # Spacing, type and shape (core defaults; a theme may override the numbers)
 
 ### One spacing scale
-**Do:** use only 4, 8, 16, 24, 32 (add 12 and 20 only if the platform needs them). Snap every gap to the 8-point grid.
+**Do:** default to 4, 8, 16, 24, 32 (add 12 and 20 if needed). Use 8-point steps for major spacing, with 4-point subdivisions for small gaps.
 **Why:** consistent rhythm reads as polished; random gaps read as "AI-made".
 **Example:** 8 inside a card, 16 between cards, 24 between sections, 16 screen margin.
 
@@ -31,7 +31,7 @@
 **Why:** nested corners must line up; very round (28+) feels toy-like.
 
 ### Minimum sizes
-**Do:** tap targets at least 44x44pt. Text that matters at least 13pt.
+**Do:** native touch targets at least 44x44pt on iOS and 48x48dp on Android; use at least 44x44 CSS px for web touch targets as Maz's default. These are interactive bounds, not glyph sizes. Default text that matters to at least 13pt on iOS; follow platform text scaling elsewhere.
 **Why:** accessibility and thumb accuracy.
 
 ### Rows fill their container
@@ -39,7 +39,7 @@
 **Why:** a click just right of the label that does nothing feels broken.
 
 ### Icon and close buttons are standard size
-**Do:** close and other icon-only buttons use the standard icon button (about 40px, same as the other round buttons), never a tiny one.
+**Do:** use the project's standard icon button. Its visible circle may be about 40 logical units; expand its hit area to the minimum above without overlapping neighbouring controls. Never mix pt, dp and CSS px as physical pixels.
 **Why:** small close buttons are hard to hit and look out of place beside standard buttons.
 
 ### Controls never select as text

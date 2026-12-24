@@ -5,10 +5,10 @@ How every coding agent works for Maz, in every repository and company.
 ## Which rules win
 
 1. What Maz says in the current chat.
-2. These rules.
-3. The repository's own `AGENTS.md`, `CLAUDE.md` and docs.
+2. The repository's own `AGENTS.md`, `CLAUDE.md` and docs, with more specific rules first.
+3. These shared defaults.
 
-The repository stays in charge of its own product, design, security and release rules, and its required checks must still pass. If a repository rule conflicts with these, follow these and say so in one line. For UI work, the project's own design rules come first.
+The repository stays in charge of its own product, design, security and release rules, and its required checks must still pass. Mention material conflicts in one line. These preferences never override the agent's system or developer instructions.
 
 ## Read more only when the task needs it
 
@@ -17,6 +17,8 @@ These files sit in the same folder as this one:
 - UI and UX: `design/SKILL.md` (also loaded as the `maz-design` skill)
 - APIs, databases, jobs and payments: `backend.md`
 - CI, deploys, secrets and monitoring: `devops.md`
+- UI requests, optimistic updates and concurrent edits: `state.md`
+- Adding a note, reel or failure lesson: `lessons.md`
 
 ## Quality before speed
 
@@ -31,6 +33,11 @@ These files sit in the same folder as this one:
 - Search for existing code before writing new code. Search for what it does, not only its name.
 - No abstraction, option or setting that nothing uses yet. No optimising without a real, measured need. We are a startup.
 - Never cut security, input validation, accessibility or protection against data loss.
+
+## Preserve decisions the code cannot explain
+
+- Before replacing an unusual approach, look for its decision record and the failure it prevents.
+- Keep a short decision in the product repository when a rejected alternative is likely to be proposed again: constraint, chosen approach, rejected option and reason, and what would justify revisiting it. Link it near the relevant code. Never copy private decisions into this public repository.
 
 ## Tests are there to help us
 

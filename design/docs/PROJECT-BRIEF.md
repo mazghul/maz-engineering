@@ -13,7 +13,7 @@ A personal, generic design system packaged as a Claude skill. It turns the desig
 3. Other design skills (ui-ux-pro-max, apple-design, emil-*).
 
 ## How it grows
-Maz sends a reel, meme or note. Claude watches or reads it, writes one rule (Do / Why / Example), decides core vs project, saves the source, commits and pushes. Contradictions are shown to Maz, never silently overwritten.
+Maz sends a reel, meme or note. Follow `../../lessons.md`: inspect the source, separate observations from inferences, scope the rule and give a verification example. Unverified sources do not become active rules. Follow `../../AGENTS.md` for review and publishing.
 
 ## Current state
 - Core files: spacing/type/shape, colour principles, motion and feedback, UX laws, process and checklist.
@@ -21,8 +21,7 @@ Maz sends a reel, meme or note. Claude watches or reads it, writes one rule (Do 
 - Not yet covered (candidates): web and responsive rules, accessibility depth, forms, empty states, onboarding, charts, dark mode, microcopy, iconography.
 
 ## Open decisions
-- Whether to add a line to the global Claude instructions so this skill is always loaded for UI work.
-- How to store reel sources (links only, or short summaries too).
+- No pending setup or source-format decision: see the root README and `../../lessons.md`.
 
 ## Next steps
 1. Review the core with Maz; fix wording.
