@@ -1,21 +1,25 @@
-# maz-design
+# maz-engineering
 
-A Claude skill holding my design system and UX rules. It is generic: spacing, type, corners, colour principles, motion, haptics, feedback, UX laws and a test checklist. Products keep their own brand rules separately, and those override this skill.
+My rules for coding agents, in one place, for every repository and company. This repository is public: never add company details, customer data or secrets.
 
-- `SKILL.md`: how Claude uses it, precedence, and how new lessons are added.
-- `core/`: the rules, one topic per file.
-- `templates/PROJECT-RULES.md`: starting point for a project's own design rules.
-- `docs/PROJECT-BRIEF.md`: what this project is for and how it grows.
+- [`AGENTS.md`](AGENTS.md): general rules. Agents load these in every session.
+- [`design/`](design/SKILL.md): design system and UX rules. Loaded for UI work as the `maz-design` skill.
 
 ## Install
 
 ```bash
-git clone git@github.com:mazghul/maz-design.git ~/Work/Skills/maz-design
-ln -s ~/Work/Skills/maz-design ~/.claude/skills/maz-design
+git clone git@github.com:mazghul/maz-engineering.git ~/Work/Skills/maz-engineering
+ln -s ~/Work/Skills/maz-engineering/design ~/.claude/skills/maz-design
 ```
 
-Claude Code then loads it as the `maz-design` skill in every project.
+Then add this line to `~/.claude/CLAUDE.md`, so Claude Code loads the general rules in every session:
+
+```text
+@~/Work/Skills/maz-engineering/AGENTS.md
+```
+
+Run `git pull` in the folder to get the latest rules.
 
 ## Grow it
 
-Send Claude a video, reel or note and say "add this to maz-design". It writes the rule, saves the source, commits and pushes.
+Send Claude a note, video or reel and say "add this to maz-engineering". It writes the rule in the right file, saves the source, commits and pushes.

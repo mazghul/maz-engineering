@@ -4,12 +4,12 @@
 A personal, generic design system packaged as a Claude skill. It turns the design and UX lessons Maz collects (Instagram and Facebook reels, memes, articles, own feedback) into short, reusable rules that Claude applies on any product: mobile apps, websites, PWAs.
 
 ## What it is not
-- Not tied to any product. No product names, brand colours or fonts in this repo.
+- Not tied to any product. No product names, brand colours or fonts in this folder.
 - Not a copy of other design skills. It uses them for knowledge and overrules them where it disagrees.
 
 ## Layers (highest wins)
 1. Project design rules, kept in each project (brand tokens, fonts, layout patterns).
-2. maz-design core (this repo).
+2. maz-design core (this folder).
 3. Other design skills (ui-ux-pro-max, apple-design, emil-*).
 
 ## How it grows
@@ -21,7 +21,6 @@ Maz sends a reel, meme or note. Claude watches or reads it, writes one rule (Do 
 - Not yet covered (candidates): web and responsive rules, accessibility depth, forms, empty states, onboarding, charts, dark mode, microcopy, iconography.
 
 ## Open decisions
-- Public or private repo (currently private).
 - Whether to add a line to the global Claude instructions so this skill is always loaded for UI work.
 - How to store reel sources (links only, or short summaries too).
 
