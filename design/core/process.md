@@ -26,12 +26,14 @@
 - Fonts: only display + one body family.
 - Spacing on the 8-point scale; no big empty gaps; nothing overlapping.
 - Text on photos readable (scrim).
-- Sheets frosted, with grabber and dimmed background.
-- Haptics on taps; no double haptics.
+- Sheets follow the theme and accessibility settings; draggable sheets have a grabber.
+- Haptics appropriate to platform and settings; no double feedback.
 - Large text size, Reduce Motion, and VoiceOver labels checked.
 - Retest after each OS update: permission prompts, larger text sizes, buttons near rounded screen corners.
 - Interruptions: a call mid-purchase, switching apps mid-upload, screen lock mid-video, Low Power Mode.
 - Cold launch: no flicker or layout jump as data loads.
+- Motion changes: run the reversal and stale-callback checks in `motion-feedback.md`.
+- Request-driven UI: run the relevant race and rollback checks in `../../state.md`.
 
 ### Parallel agents: one owner per area
 **Do:** give each area to one agent on its own branch; share tokens in one theme file; merge often; each agent uses its own simulator.

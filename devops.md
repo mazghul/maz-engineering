@@ -14,6 +14,7 @@ For CI, deploys, secrets, infrastructure and monitoring. The repository's own re
 - Try it in a preview or staging environment first.
 - Know how to roll back before deploying. Afterwards, check that it works.
 - Ask before anything that deletes data, causes downtime or changes production settings.
+- During a rolling deploy, old and new servers, queued payloads and cached clients coexist. Verify the mixed-version path before rollout. A code rollback does not undo a migration or external effect; record which changes need a forward repair and how to find affected operations.
 
 ## Secrets and access
 

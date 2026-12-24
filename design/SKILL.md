@@ -9,11 +9,15 @@ Maz's generic design system, built from the design videos, reels and feedback Ma
 
 ## Precedence (highest first)
 
+Subject to the current task and the agent's instruction hierarchy (see `../AGENTS.md`):
+
 1. **The project's own design rules** (a project skill such as `.claude/skills/<project>-design/`, a `design/` folder, or a design section in the project's `CLAUDE.md`). Brand tokens and layout patterns live here.
 2. **maz-design (this skill).** The default rules for everything the project doesn't define.
 3. **Other design skills** (`ui-ux-pro-max`, `apple-design`, `emil-*`, etc.). Use them for knowledge this skill doesn't have (platform guidelines, palettes, motion craft), never to overrule 1 or 2. If one of them conflicts with a maz-design rule, follow maz-design and say so in one line.
 
 When a rule is missing everywhere, say so and propose one; don't invent a style.
+
+Numbers, materials and aesthetic choices here are Maz's defaults. Scope them to the platform; never treat a preference as an accessibility or correctness requirement.
 
 ## How to use it
 
@@ -24,6 +28,7 @@ When a rule is missing everywhere, say so and propose one; don't invent a style.
    - `core/motion-feedback.md`: motion timing, haptics, button feedback, no layout shift.
    - `core/ux-laws.md`: UX laws and how they show up in a screen.
    - `core/process.md`: how to run a redesign without breaking things, plus the checklist.
+   - `../state.md`: stale responses, optimistic updates and concurrent edits when the UI changes data.
 3. Apply project rules first, core second. Where neither applies, say why.
 4. Before calling it done, run the checklist at the end of `core/process.md`.
 
@@ -33,30 +38,16 @@ When a rule is missing everywhere, say so and propose one; don't invent a style.
 2. One 8-point scale for spacing, at most three gap sizes per screen, related things close together.
 3. One type scale. A display font only for titles; one body family everywhere else.
 4. One main (accent) action per screen, within thumb reach.
-5. Glass only for things that float; sheets are never plain white over a coloured app.
-6. Tell people what happened: haptics, spinner then tick, disabled buttons say why, skeletons.
-7. Motion is short (0.1 to 0.5s), ease-out, interruptible, and absent for things done 100 times a day. Respect Reduce Motion.
+5. Floating surfaces share the theme's material; use opaque accessibility fallbacks when needed.
+6. Tell people what happened; haptics follow platform conventions and settings.
+7. Motion defaults to short ease-out entrances; reverse from the current frame and cancel stale callbacks. Respect Reduce Motion.
 8. Never shift a layout under a finger.
 9. Only show real data.
 10. Never lose a feature or a screen. Inventory first, test every flow after.
 
 ## Adding a new lesson (Maz sends a video, reel, link, meme or note)
 
-1. Understand it and write the lesson as one rule: what to do, why, and a good/bad example. Keep it generic: no product names.
-2. Decide where it belongs: **maz-design core** if it holds for any product; **the project's rules** if it is about one product's look. When unsure, ask Maz.
-3. Use the rule format below, in the best-fitting core file (create a new file and list it above if needed).
-4. If it contradicts an existing rule, show both to Maz and ask which wins; don't silently overwrite.
-5. Add the source (link or date + short note) under `### Sources` in that file.
-6. Commit and push the repo so the update is saved.
-
-### Rule format
-
-```
-### <Short rule name>
-**Do:** <one or two sentences>
-**Why:** <reason, ideally the user-facing effect>
-**Example:** <good vs bad, with numbers if relevant>
-```
+Follow [`../lessons.md`](../lessons.md) for source inspection, scope, conflicts and the rule format. Put reusable design lessons in the best-fitting core file; keep one product's look in its project rules. List any new core file above.
 
 ## Related skills
 

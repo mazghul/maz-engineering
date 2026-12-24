@@ -1,5 +1,7 @@
 # Colour principles (core; the actual palette comes from the project theme)
 
+Material and palette choices below are Maz's defaults; project and platform rules override them. High-contrast and reduced-transparency modes may need opaque surfaces.
+
 ### Colour has roles, not decorations
 **Do:** name roles: background, card, text, secondary text, accent (the one action), secondary accent (info/rest), success, destructive. Every colour in the app maps to a role. Dark mode later = swap one set of values.
 **Why:** easy theming, and screens stay consistent.
@@ -25,12 +27,12 @@
 **Do:** strong glass/blur only for floating things (tab bar, sheets, round buttons on photos). Content cards use a quieter material.
 **Why:** glass over glass is unreadable.
 
-### Sheets are never plain white over a coloured app
-**Do:** sheets use the theme's frosted material, with a grabber, large corner radius, and a dimmed or blurred background (about 25%).
+### Sheets follow the theme's surface treatment
+**Do:** default to the theme's frosted material for floating sheets, with a grabber where draggable, large corner radius, and a dimmed or blurred background (about 25%). Use an opaque themed surface when the platform, readability or accessibility settings require it.
 **Watch out:** an opaque subview background hides the frost.
 
 ### One glass for everything that pops up
-**Do:** menus, popovers, flyouts and panels share one see-through glass, the same one the content cards use, with the same edge. Never one solid dark sheet here and frosted glass there.
+**Do:** menus, popovers, flyouts and panels share the theme's floating material and edge; content cards keep their quieter material. Apply opaque accessibility fallbacks consistently.
 **Why:** matching materials make pop-ups read as one family; a solid sheet among glass looks broken.
 
 ### Glass edges: one thin, even line
