@@ -23,6 +23,7 @@ These files sit in the same folder as this one:
 - We build production software, not quick demos. Take the time to get it right.
 - Follow SOLID and the project's design principles.
 - Finish the whole job: callers, error and empty states, docs. Fix the cause, and every copy of the problem.
+- A bug in one app is probably in the others. Before you call it fixed, look at the same screen in every app of the product and every way it opens (browser tab, installed app, desktop). Fix them together, or say which are left and why.
 
 ## Keep it simple
 
