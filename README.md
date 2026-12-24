@@ -4,6 +4,8 @@ My rules for coding agents, in one place, for every repository and company. This
 
 - [`AGENTS.md`](AGENTS.md): general rules. Agents load these in every session.
 - [`design/`](design/SKILL.md): design system and UX rules. Loaded for UI work as the `maz-design` skill.
+- [`backend.md`](backend.md): APIs, databases, jobs and payments. Read for backend work.
+- [`devops.md`](devops.md): CI, deploys, secrets and monitoring. Read for DevOps work.
 
 ## Install
 

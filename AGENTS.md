@@ -15,6 +15,8 @@ The repository stays in charge of its own product, design, security and release 
 These files sit in the same folder as this one:
 
 - UI and UX: `design/SKILL.md` (also loaded as the `maz-design` skill)
+- APIs, databases, jobs and payments: `backend.md`
+- CI, deploys, secrets and monitoring: `devops.md`
 
 ## Quality before speed
 
