@@ -1,6 +1,6 @@
 ---
 name: maz-design
-description: Maz's own design system and UX rules for mobile and web apps: spacing, type, corners, colour principles, motion, haptics, feedback, UX laws and a test checklist. Use first, for any UI or UX work (designing, reskinning, reviewing, building a screen or flow), and when the user says "maz design", "follow my design system", or sends a new design lesson from a video or reel. Its rules take precedence over other design skills; a project's own design rules take precedence over it.
+description: Maz's own design system and UX rules for mobile and web apps, covering spacing, type, corners, colour principles, motion, haptics, feedback, UX laws, native feel in Expo and React Native apps, and a test checklist. Use first, for any UI or UX work (designing, reskinning, reviewing, building a screen or flow), and when the user says "maz design", "follow my design system", or sends a new design lesson from a video or reel. Its rules take precedence over other design skills; a project's own design rules take precedence over it.
 ---
 
 # maz-design
@@ -26,6 +26,7 @@ Numbers, materials and aesthetic choices here are Maz's defaults. Scope them to 
    - `core/spacing-type-shape.md`: spacing scale, type scale, corners, tap targets.
    - `core/colour-principles.md`: colour roles, contrast, scrims, glass and sheet principles.
    - `core/motion-feedback.md`: motion timing, haptics, button feedback, no layout shift.
+   - `core/expo-native.md`: native feel in Expo and React Native apps: tabs, zoom from a card, sheets, glass, keyboard, Android. Read it for every screen of such an app.
    - `core/ux-laws.md`: UX laws and how they show up in a screen.
    - `core/process.md`: how to run a redesign without breaking things, plus the checklist.
    - `../state.md`: stale responses, optimistic updates and concurrent edits when the UI changes data.
